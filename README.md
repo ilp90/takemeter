@@ -1,5 +1,4 @@
 # TakeMeter — r/soccer Discourse Classifier
-## AI201 · Project 3
 
 A fine-tuned text classifier that labels r/soccer posts as `analysis`, `hot_take`, or `reaction`, evaluated against a zero-shot LLM baseline.
 
